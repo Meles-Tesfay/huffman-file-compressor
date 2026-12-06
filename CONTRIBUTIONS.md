@@ -8,13 +8,13 @@ This project is developed collaboratively by **seven team members** using C++ an
 
 | Member | GitHub Username | Assigned Responsibility |
 | --- | --- | --- |
-| 1 | To be added | Huffman tree construction & tree/header serialization |
-| 2 | To be added | Byte frequency calculation, CLI interface & compression metrics |
-| 3 | medibrhanu86-droid | Huffman code table generation & edge-case handling (empty / single-byte files) |
-| 4 | To be added | File compression pipeline (encoding + writing header & bitstream) |
-| 5 | To be added | File decompression pipeline (reading header + decoding bitstream) |
-| 6 | To be added | Bit-level binary file I/O (`BitWriter` / `BitReader`) & integration testing |
-| 7 | To be added | Documentation, test coordination & File I/O / efficiency analysis (`docs/ANALYSIS.md`) |
+| 1. Haile sisay | abinacs05  | Huffman tree construction & tree/header serialization |
+| 2. Saron Adane | Saron Adane | Byte frequency calculation, CLI interface & compression metrics |
+| 3. Medanit Brhanu | medibrhanu86-droid | Huffman code table generation & edge-case handling (empty / single-byte files) |
+| 4. Yeabsra Luleseged | yeabsiraluleseged61 | File compression pipeline (encoding + writing header & bitstream) |
+| 5. Amanuel lemesa | To be added | File decompression pipeline (reading header + decoding bitstream) |
+| 6. Getnet Abera | To be added | Bit-level binary file I/O (`BitWriter` / `BitReader`) & integration testing |
+| 7. Meles Tesfay | Meles-Tesfay| Documentation, test coordination & File I/O / efficiency analysis (`docs/ANALYSIS.md`) |
 
 ---
 
