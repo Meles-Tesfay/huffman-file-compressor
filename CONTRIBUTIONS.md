@@ -10,7 +10,7 @@ This project is developed collaboratively by **seven team members** using C++ an
 | --- | --- | --- |
 | 1 | To be added | Huffman tree construction & tree/header serialization |
 | 2 | To be added | Byte frequency calculation, CLI interface & compression metrics |
-| 3 | To be added | Huffman code table generation & edge-case handling (empty / single-byte files) |
+| 3 | medibrhanu86-droid | Huffman code table generation & edge-case handling (empty / single-byte files) |
 | 4 | To be added | File compression pipeline (encoding + writing header & bitstream) |
 | 5 | To be added | File decompression pipeline (reading header + decoding bitstream) |
 | 6 | To be added | Bit-level binary file I/O (`BitWriter` / `BitReader`) & integration testing |
