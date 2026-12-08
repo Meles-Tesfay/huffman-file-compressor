@@ -25,8 +25,9 @@ If a file contains only **1 unique byte value** (e.g., `"aaaaaa"`), the Huffman 
 
 ### Deterministic Tree Reconstruction
 Both compression and decompression build the Huffman tree from the same frequency table. To guarantee identical trees:
-- Insert entries in ascending byte order (`0` to `255`).
-- In the min-heap comparator, order by **lowest frequency first**, breaking ties deterministically (e.g., by lowest byte value or creation order).
+- Insert leaves in ascending byte order (`0` to `255`).
+- In the min-heap, order nodes by **lowest frequency**, then by the **lowest byte value contained in the node's subtree**, then by creation order.
+- When combining nodes, remove the first node as the left child and the second as the right child.
 
 ---
 
