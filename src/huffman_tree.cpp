@@ -1,5 +1,6 @@
 #include "huffman_tree.h"
 
+#include <algorithm>
 #include <queue>
 #include <vector>
 
@@ -7,6 +8,7 @@ namespace {
 
 struct HeapEntry {
     HuffmanNode* node;
+    uint16_t minSymbol;
     uint64_t seq; // Strictly increasing ID guarantees deterministic tie-breaking.
 };
 
@@ -14,6 +16,9 @@ struct HeapCompare {
     bool operator()(const HeapEntry& a, const HeapEntry& b) const {
         if (a.node->freq != b.node->freq) {
             return a.node->freq > b.node->freq;
+        }
+        if (a.minSymbol != b.minSymbol) {
+            return a.minSymbol > b.minSymbol;
         }
         return a.seq > b.seq;
     }
@@ -29,7 +34,7 @@ HuffmanNode* buildHuffmanTree(const FrequencyTable& freqs) {
     for (int i = 0; i < 256; ++i) {
         if (freqs[i] > 0) {
             auto* leaf = new HuffmanNode{static_cast<uint8_t>(i), freqs[i], nullptr, nullptr};
-            minHeap.push(HeapEntry{leaf, nextSeq++});
+            minHeap.push(HeapEntry{leaf, static_cast<uint16_t>(i), nextSeq++});
         }
     }
 
@@ -49,7 +54,7 @@ HuffmanNode* buildHuffmanTree(const FrequencyTable& freqs) {
             left.node,
             right.node,
         };
-        minHeap.push(HeapEntry{parent, nextSeq++});
+        minHeap.push(HeapEntry{parent, std::min(left.minSymbol, right.minSymbol), nextSeq++});
     }
 
     return minHeap.top().node;
