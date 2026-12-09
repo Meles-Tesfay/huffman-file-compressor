@@ -22,13 +22,7 @@ HuffmanNode* buildHuffmanTree(const FrequencyTable& freqs);
 void freeHuffmanTree(HuffmanNode* root);
 CodeTable generateCodes(const HuffmanNode* root);
 
-class BitWriter {
-public:
-    explicit BitWriter(std::ostream& out);
-    void writeBit(uint8_t bit);
-    void writeBits(const std::string& bits);
-    void flush();
-};
+#include "bitio.hpp"
 
 struct CompressionStats {
     uint64_t originalBytes = 0;
@@ -163,4 +157,4 @@ CompressionStats compressFile(const std::string& inputPath,
     stats.elapsedMs = std::chrono::duration<double, std::milli>(
         std::chrono::steady_clock::now() - start).count();
     return stats;
-}s
+}
