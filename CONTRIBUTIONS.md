@@ -22,7 +22,7 @@ This project is developed collaboratively by **seven team members** using C++ an
 
 - **Individual Accounts:** Every member must commit and open pull requests using their own GitHub account.
 - **Shared Interfaces First:** Agree on shared header structs (`FrequencyTable`, `HuffmanNode`, binary file header format, and `BitWriter`/`BitReader` APIs) before parallel implementation begins.
-- **Branch Naming:** Use descriptive feature branches off `main` (e.g., `feat/bit-io`, `feat/huffman-tree`, `feat/compressor`, `docs/analysis`). Never push directly to `main`.
+- **Branch Naming:** Use descriptive feature branches off `main`. Never push directly to `main`.
 - **Pull Requests & Code Review:** Submit a Pull Request (PR) for every change and require at least **1–2 peer reviews** before merging.
 - **Commit Messages:** Write clear, meaningful commit messages (e.g., `feat: implement buffered BitWriter for binary output`).
 - **Testing Before Merge:** Verify that the project compiles cleanly and all relevant tests pass before requesting a merge.
@@ -34,7 +34,6 @@ This project is developed collaboratively by **seven team members** using C++ an
 
 Individual contributions are tracked through:
 - Commits and Pull Requests on GitHub
-- Code reviews and issue discussions
 - Unit/integration testing
 - Technical documentation and performance analysis
 
