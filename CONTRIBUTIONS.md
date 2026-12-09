@@ -23,7 +23,7 @@ This project is developed collaboratively by **seven team members** using C++ an
 - **Individual Accounts:** Every member must commit and open pull requests using their own GitHub account.
 - **Shared Interfaces First:** Agree on shared header structs (`FrequencyTable`, `HuffmanNode`, binary file header format, and `BitWriter`/`BitReader` APIs) before parallel implementation begins.
 - **Branch Naming:** Use descriptive feature branches off `main`. Never push directly to `main`.
-- **Pull Requests & Code Review:** Submit a Pull Request (PR) for every change and require at least **1–2 peer reviews** before merging.
+- **Pull Requests :** Submit a Pull Request (PR) 
 - **Commit Messages:** Write clear, meaningful commit messages (e.g., `feat: implement buffered BitWriter for binary output`).
 - **Testing Before Merge:** Verify that the project compiles cleanly and all relevant tests pass before requesting a merge.
 - **No Build Artifacts:** Never commit compiled binaries (`.exe`, `.o`, `.out`) or temporary compressed test outputs (enforced by `.gitignore`).
