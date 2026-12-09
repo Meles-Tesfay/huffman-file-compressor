@@ -52,11 +52,11 @@ This document addresses the project's core analysis requirements:
 
 ## 3. Benchmark Results
 
-*(To be populated after running tests on `samples/`)*
+Measured using `build/huffman.exe` (`g++ -std=c++17 -O2`) on the files in `samples/`:
 
 | Sample File | File Type | Original Size (B) | Compressed Size (B) | Compression Ratio | Space Savings (%) | Compress Time (ms) | Decompress Time (ms) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `sample_text.txt` | Plain Text | — | — | — | — | — | — |
-| `sample_code.cpp` | Source Code | — | — | — | — | — | — |
-| `sample_repeat.txt` | Repetitive | — | — | — | — | — | — |
-| `sample_binary.bin` | Binary | — | — | — | — | — | — |
+| `sample_text.txt` | Plain Text | 3,507 | 2,911 | 1.20:1 | 16.99% | 7.36 | 6.13 |
+| `sample_code.cpp` | Source Code | 13,383 | 8,747 | 1.53:1 | 34.64% | 30.29 | 5.81 |
+| `sample_repeat.txt` | Repetitive | 6,800 | 3,971 | 1.71:1 | 41.60% | 58.02 | 3.81 |
+| `sample_binary.bin` | Binary | 112,992 | 78,770 | 1.43:1 | 30.29% | 66.06 | 10.82 |
